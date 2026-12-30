@@ -4,7 +4,7 @@ Uma vitrine conceitual de discos e toca-discos, desenhada como uma loja clássic
 
 ## Demonstração
 
-https://davisteil08.github.io/RetroSound/
+https://davisteildev.github.io/RetroSound/
 
 ## O que você encontra
 
@@ -25,7 +25,7 @@ Este é um projeto de interface para portfólio. Os preços e produtos são cont
 Clone o repositório e inicie um servidor estático na pasta do projeto:
 
 ```bash
-git clone https://github.com/DaviSteil08/RetroSound.git
+git clone https://github.com/davisteildev/RetroSound.git
 cd RetroSound
 python -m http.server 8000
 ```
@@ -41,4 +41,4 @@ Abra http://localhost:8000. Também é possível abrir `index.html` diretamente,
 
 ## Autor
 
-Davi Steil · [GitHub](https://github.com/DaviSteil08) · [LinkedIn](https://www.linkedin.com/in/davi-steil-8a3026309)
+Davi Steil · [GitHub](https://github.com/davisteildev) · [LinkedIn](https://www.linkedin.com/in/davi-steil/)
